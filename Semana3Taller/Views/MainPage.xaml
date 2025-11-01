@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Semana3Taller.Views.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Nuevo Contacto">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="12">
+
+            <Image Source="banner.png" HeightRequest="140" Aspect="AspectFill" />
+
+            <Label Text="Registro de Contacto" FontSize="22" FontAttributes="Bold" />
+
+            <Label Text="Identificación" />
+            <Picker x:Name="pkTipoId" Title="Seleccione...">
+                <Picker.Items>
+                    <x:String>CI</x:String>
+                    <x:String>RUC</x:String>
+                    <x:String>Pasaporte</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Número" />
+            <Entry x:Name="txtIdentificacion" Keyboard="Numeric" Placeholder="10 o 13 dígitos si aplica" />
+
+            <Label Text="Nombres" />
+            <Entry x:Name="txtNombres" Placeholder="Nombres" />
+
+            <Label Text="Apellidos" />
+            <Entry x:Name="txtApellidos" Placeholder="Apellidos" />
+
+            <Label Text="Fecha" />
+            <DatePicker x:Name="dpFecha" />
+
+            <Label Text="Correo" />
+            <Entry x:Name="txtCorreo" Keyboard="Email" Placeholder="correo@dominio.com" />
+
+            <Label Text="Salario" />
+            <Entry x:Name="txtSalario" Keyboard="Numeric" Placeholder="0.00" />
+
+            <Image Source="logo.png" HeightRequest="80" HorizontalOptions="Center" />
+
+            <Button Text="Guardar y Ver Detalle"
+              BackgroundColor="#2563EB"
+              TextColor="White"
+              Clicked="OnGuardarClicked" />  
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
